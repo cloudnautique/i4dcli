@@ -8,7 +8,7 @@ require (
 	github.com/emersion/go-message v0.18.2
 	github.com/emersion/go-vcard v0.1.0
 	github.com/emersion/go-webdav v0.8.0
-	github.com/mark3labs/mcp-go v1.6.0
+	github.com/mark3labs/mcp-go v1.7.0
 	github.com/teambition/rrule-go v1.8.2
 	golang.org/x/term v0.48.0
 )
