@@ -7,10 +7,10 @@ require (
 	github.com/emersion/go-imap/v2 v2.0.0-beta.9
 	github.com/emersion/go-message v0.18.2
 	github.com/emersion/go-vcard v0.1.0
-	github.com/emersion/go-webdav v0.8.0
-	github.com/mark3labs/mcp-go v1.7.0
+	github.com/emersion/go-webdav v0.8.1
+	github.com/mark3labs/mcp-go v1.9.0
 	github.com/teambition/rrule-go v1.8.2
-	golang.org/x/term v0.48.0
+	golang.org/x/term v0.49.0
 )
 
 require (
@@ -20,6 +20,7 @@ require (
 	github.com/santhosh-tekuri/jsonschema/v6 v6.0.2 // indirect
 	github.com/spf13/cast v1.7.1 // indirect
 	github.com/yosida95/uritemplate/v3 v3.0.2 // indirect
-	golang.org/x/sys v0.50.0 // indirect
+	golang.org/x/sys v0.51.0 // indirect
 	golang.org/x/text v0.14.0 // indirect
+	golang.org/x/time v0.14.0 // indirect
 )
